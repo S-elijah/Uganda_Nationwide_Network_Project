@@ -1,5 +1,7 @@
 # Uganda Nationwide Network Prototype
 
+![Uganda nationwide network topology in Cisco Packet Tracer](images/01-topology.png)
+
 A Cisco Packet Tracer learning project exploring how a central network could connect regional networks in Uganda, provide access to a shared web server, and use an edge firewall to regulate traffic from a simulated external network.
 
 > **Project status:** A small lab prototype, not a real nationwide network or internet service. The design currently models Kampala, Mbarara and Gulu; it does not represent actual infrastructure or coverage across Uganda.
